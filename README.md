@@ -16,11 +16,20 @@ Aplikasi mobile untuk mengelola jadwal harian Anda dengan mudah. Dibangun menggu
 
 ### Screenshot
 
+### Login
+![Login](screenshots/login.png) 
 
-|Login ![Login](screenshots/login.png) |Home ![Home](screenshots/home.png) |Tambah Jadwal ![Tambah_Jadwal](screenshots/tambah1.png) |Edit Jadwal ![Edit_Jadwal](screenshots/edit.png) |Hapus Jadwal ![Edit_Jadwal](screenshots/hapus.png) |
+### Home
+![Home](screenshots/home.png) 
 
+### Tambah Jadwal 
+![Tambah_Jadwal](screenshots/tambah1.png) 
 
+### Edit Jadwal 
+![Edit_Jadwal](screenshots/edit.png) 
 
+### Hapus Jadwal 
+![Edit_Jadwal](screenshots/hapus.png) 
 
 
 ## 🛠️ Teknologi

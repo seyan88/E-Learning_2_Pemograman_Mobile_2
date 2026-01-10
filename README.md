@@ -31,6 +31,8 @@ Aplikasi mobile untuk mengelola jadwal harian Anda dengan mudah. Dibangun menggu
 ### Hapus Jadwal 
 ![Edit_Jadwal](screenshots/hapus.png) 
 
+### Video Demo
+![Demo Video](screenshots/demo.mp4)
 
 ## 🛠️ Teknologi
 
